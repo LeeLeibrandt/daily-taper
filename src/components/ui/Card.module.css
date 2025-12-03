@@ -1,0 +1,31 @@
+.card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  transition: all var(--transition-base);
+}
+
+.clickable {
+  cursor: pointer;
+}
+
+.clickable:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+/* Padding variants */
+.padding-none {
+  padding: 0;
+}
+
+.padding-sm {
+  padding: var(--space-2);
+}
+
+.padding-md {
+  padding: var(--space-3);
+}
+
+.padding-lg {
+  padding: var(--space-4);
+}

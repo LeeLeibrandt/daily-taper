@@ -1,0 +1,43 @@
+.marqueeContainer {
+  width: 100%;
+  background-color: var(--color-charcoal);
+  color: var(--color-stone);
+  overflow: hidden;
+  padding: var(--space-4) 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.marquee {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.marqueeContent {
+  display: flex;
+  width: fit-content;
+  animation: marquee 40s linear infinite;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee:hover .marqueeContent {
+  animation-play-state: paused;
+}
+
+.marqueeText {
+  font-family: var(--font-japanese);
+  font-size: clamp(var(--text-xl), 4vw, var(--text-3xl));
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+  padding: 0 var(--space-4);
+}

@@ -1,0 +1,32 @@
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    var(--color-stone) 0%,
+    #F5F4F2 50%,
+    var(--color-stone) 100%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.rectangular {
+  /* Default */
+}
+
+.text {
+  border-radius: 4px;
+  height: 1em;
+}
+
+.circular {
+  border-radius: 50%;
+}

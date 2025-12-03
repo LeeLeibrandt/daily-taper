@@ -1,0 +1,101 @@
+.page {
+  min-height: 100vh;
+  padding: var(--space-8) 0;
+}
+
+.header {
+  margin-bottom: var(--space-6);
+}
+
+.heroImage {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto var(--space-8) auto;
+  overflow: hidden;
+}
+
+.heroImage img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+.contentSection {
+  max-width: 900px;
+  margin: 0 auto var(--space-8) auto;
+}
+
+.contentSection h2 {
+  margin-bottom: var(--space-4);
+}
+
+.textContent {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.textContent p {
+  font-size: var(--text-lg);
+  line-height: 1.8;
+  color: var(--color-text-secondary);
+}
+
+.valuesGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+  margin-top: var(--space-4);
+}
+
+@media (min-width: 768px) {
+  .valuesGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.value {
+  padding: var(--space-4);
+  background-color: var(--color-stone);
+}
+
+.value h4 {
+  font-size: var(--text-xl);
+  margin-bottom: var(--space-2);
+}
+
+.value p {
+  color: var(--color-text-secondary);
+  line-height: 1.7;
+  margin: 0;
+}
+
+.ctaSection {
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+  padding: var(--space-8) var(--space-4);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+}
+
+.ctaSection h3 {
+  margin-bottom: var(--space-3);
+}
+
+.ctaSection p {
+  font-size: var(--text-lg);
+  color: var(--color-text-secondary);
+  margin: 0;
+}
+
+.link {
+  color: var(--color-charcoal);
+  text-decoration: underline;
+  font-weight: 500;
+}
+
+.link:hover {
+  opacity: 0.7;
+}
