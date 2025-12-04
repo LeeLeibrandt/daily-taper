@@ -1,0 +1,127 @@
+.footer {
+  background-color: var(--color-charcoal);
+  color: var(--color-stone);
+  margin-top: var(--space-12);
+}
+
+.container {
+  max-width: var(--max-width-2xl);
+  margin: 0 auto;
+  padding: var(--space-8) var(--space-3);
+}
+
+@media (min-width: 768px) {
+  .container {
+    padding: var(--space-10) var(--space-4);
+  }
+}
+
+@media (min-width: 1024px) {
+  .container {
+    padding: var(--space-12) var(--space-6);
+  }
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+  margin-bottom: var(--space-8);
+}
+
+@media (min-width: 768px) {
+  .grid {
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: var(--space-8);
+  }
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+/* Logo */
+.logoBox {
+  border: 2px solid var(--color-stone);
+  padding: var(--space-1) var(--space-2);
+  display: inline-block;
+  margin-bottom: var(--space-2);
+}
+
+.logoText {
+  font-family: var(--font-japanese);
+  font-size: var(--text-base);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--color-stone);
+}
+
+.tagline {
+  font-size: var(--text-sm);
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  margin-bottom: var(--space-1);
+}
+
+.description {
+  font-size: var(--text-sm);
+  line-height: 1.6;
+  color: var(--color-sand);
+  max-width: 400px;
+  margin: 0;
+}
+
+.sectionTitle {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: var(--space-2);
+}
+
+.linkList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.link {
+  font-size: var(--text-sm);
+  color: var(--color-sand);
+  transition: color var(--transition-fast);
+}
+
+.link:hover {
+  color: var(--color-stone);
+}
+
+/* Bottom Bar */
+.bottom {
+  padding-top: var(--space-6);
+  border-top: 1px solid rgba(232, 230, 227, 0.2);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  align-items: center;
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .bottom {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+  }
+}
+
+.copyright,
+.madeIn {
+  font-size: var(--text-xs);
+  color: var(--color-sand);
+  margin: 0;
+}

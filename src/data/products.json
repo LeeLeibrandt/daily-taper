@@ -1,0 +1,296 @@
+[
+  {
+    "id": "balloon-charcoal-001",
+    "shopifyProductId": "your-shopify-product-id-1",
+    "name": "Balloon Trouser",
+    "slug": "balloon-trouser-charcoal",
+    "price": 1299,
+    "color": "Charcoal Black",
+    "fit": "balloon",
+    "images": [
+      "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=800&q=80",
+      "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=800&q=80",
+      "https://images.unsplash.com/photo-1506629082955-511b1aa562c8?w=800&q=80"
+    ],
+    "description": "Our signature balloon trouser combines Japanese minimalism with Cape Town craftsmanship. Features a relaxed, curved silhouette that tapers gently at the ankle.",
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "availableSizes": ["XS", "S", "M", "L", "XL"],
+    "modelInfo": {
+      "height": "180cm",
+      "size": "M"
+    },
+    "fitInfo": {
+      "description": "Relaxed through hip and thigh with dramatic taper below the knee",
+      "features": [
+        "High rise for comfort",
+        "Curved silhouette creates visual interest",
+        "Roomy through hip and thigh",
+        "Tapered leg opening: 16cm",
+        "Best for: everyday wear, smart casual"
+      ]
+    },
+    "fabricInfo": {
+      "composition": "100% Cotton Twill",
+      "weight": "280gsm",
+      "features": [
+        "Soft, breathable cotton",
+        "Structured drape maintains shape",
+        "Pre-washed for minimal shrinkage",
+        "Durable construction"
+      ]
+    },
+    "careInstructions": [
+      "Machine wash cold with similar colors",
+      "Tumble dry low or hang dry",
+      "Iron on medium heat if needed",
+      "Do not bleach"
+    ],
+    "inStock": true,
+    "featured": true
+  },
+  {
+    "id": "barrel-navy-001",
+    "shopifyProductId": "your-shopify-product-id-2",
+    "name": "Barrel Trouser",
+    "slug": "barrel-trouser-navy",
+    "price": 1399,
+    "color": "Washed Navy",
+    "fit": "barrel",
+    "images": [
+      "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=800&q=80",
+      "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=800&q=80",
+      "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&q=80"
+    ],
+    "description": "A modern take on wide-leg trousers. The barrel fit offers maximum comfort with a contemporary Japanese aesthetic.",
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "availableSizes": ["S", "M", "L", "XL"],
+    "modelInfo": {
+      "height": "175cm",
+      "size": "M"
+    },
+    "fitInfo": {
+      "description": "Wide through entire leg with subtle taper at ankle",
+      "features": [
+        "Mid-high rise for versatility",
+        "Barrel shape creates modern silhouette",
+        "Generous room throughout",
+        "Tapered leg opening: 18cm",
+        "Best for: statement looks, creative wear"
+      ]
+    },
+    "fabricInfo": {
+      "composition": "98% Cotton, 2% Elastane",
+      "weight": "320gsm",
+      "features": [
+        "Slight stretch for comfort",
+        "Enzyme washed for soft hand feel",
+        "Rich, saturated color",
+        "Maintains structure while draping beautifully"
+      ]
+    },
+    "careInstructions": [
+      "Machine wash cold inside out",
+      "Hang dry to maintain shape",
+      "Steam or iron on low heat",
+      "Wash separately first wear"
+    ],
+    "inStock": true,
+    "featured": true
+  },
+  {
+    "id": "straight-chocolate-001",
+    "shopifyProductId": "your-shopify-product-id-3",
+    "name": "Straight Taper Trouser",
+    "slug": "straight-taper-trouser-chocolate",
+    "price": 1199,
+    "color": "Dark Chocolate",
+    "fit": "straight",
+    "images": [
+      "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=800&q=80",
+      "https://images.unsplash.com/photo-1463453091185-61582044d556?w=800&q=80",
+      "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?w=800&q=80"
+    ],
+    "description": "The most versatile trouser in our collection. Clean, straight lines with a subtle taper create a timeless silhouette.",
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "availableSizes": ["XS", "S", "M", "L", "XL"],
+    "modelInfo": {
+      "height": "178cm",
+      "size": "M"
+    },
+    "fitInfo": {
+      "description": "Straight through hip and thigh with gentle taper from knee to ankle",
+      "features": [
+        "Regular rise for classic fit",
+        "Straight leg maintains clean lines",
+        "Comfortable through thigh",
+        "Tapered leg opening: 15cm",
+        "Best for: everyday wear, office, versatile styling"
+      ]
+    },
+    "fabricInfo": {
+      "composition": "100% Organic Cotton",
+      "weight": "260gsm",
+      "features": [
+        "GOTS certified organic cotton",
+        "Soft, lightweight feel",
+        "Naturally breathable",
+        "Eco-friendly production"
+      ]
+    },
+    "careInstructions": [
+      "Machine wash cold",
+      "Tumble dry low",
+      "Iron on medium if desired",
+      "Can be dry cleaned"
+    ],
+    "inStock": true,
+    "featured": true
+  },
+  {
+    "id": "balloon-sand-001",
+    "shopifyProductId": "your-shopify-product-id-4",
+    "name": "Balloon Trouser",
+    "slug": "balloon-trouser-sand",
+    "price": 1299,
+    "color": "Warm Sand",
+    "fit": "balloon",
+    "images": [
+      "https://images.unsplash.com/photo-1581803118522-7b72a50f7e9f?w=800&q=80",
+      "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=800&q=80",
+      "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=800&q=80"
+    ],
+    "description": "Our balloon trouser in a versatile warm sand colorway. Perfect for transitional seasons.",
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "availableSizes": ["XS", "S", "M", "L"],
+    "modelInfo": {
+      "height": "182cm",
+      "size": "L"
+    },
+    "fitInfo": {
+      "description": "Relaxed through hip and thigh with dramatic taper below the knee",
+      "features": [
+        "High rise for comfort",
+        "Curved silhouette creates visual interest",
+        "Roomy through hip and thigh",
+        "Tapered leg opening: 16cm",
+        "Best for: everyday wear, smart casual"
+      ]
+    },
+    "fabricInfo": {
+      "composition": "100% Cotton Twill",
+      "weight": "280gsm",
+      "features": [
+        "Soft, breathable cotton",
+        "Structured drape maintains shape",
+        "Pre-washed for minimal shrinkage",
+        "Durable construction"
+      ]
+    },
+    "careInstructions": [
+      "Machine wash cold with similar colors",
+      "Tumble dry low or hang dry",
+      "Iron on medium heat if needed",
+      "Do not bleach"
+    ],
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "straight-sage-001",
+    "shopifyProductId": "your-shopify-product-id-5",
+    "name": "Straight Taper Trouser",
+    "slug": "straight-taper-trouser-sage",
+    "price": 1199,
+    "color": "Sage Green",
+    "fit": "straight",
+    "images": [
+      "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=800&q=80",
+      "https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?w=800&q=80",
+      "https://images.unsplash.com/photo-1502767089025-6572583495b9?w=800&q=80"
+    ],
+    "description": "A fresh take on our straight taper silhouette in calming sage green.",
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "availableSizes": ["S", "M", "L", "XL"],
+    "modelInfo": {
+      "height": "176cm",
+      "size": "S"
+    },
+    "fitInfo": {
+      "description": "Straight through hip and thigh with gentle taper from knee to ankle",
+      "features": [
+        "Regular rise for classic fit",
+        "Straight leg maintains clean lines",
+        "Comfortable through thigh",
+        "Tapered leg opening: 15cm",
+        "Best for: everyday wear, office, versatile styling"
+      ]
+    },
+    "fabricInfo": {
+      "composition": "100% Organic Cotton",
+      "weight": "260gsm",
+      "features": [
+        "GOTS certified organic cotton",
+        "Soft, lightweight feel",
+        "Naturally breathable",
+        "Eco-friendly production"
+      ]
+    },
+    "careInstructions": [
+      "Machine wash cold",
+      "Tumble dry low",
+      "Iron on medium if desired",
+      "Can be dry cleaned"
+    ],
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "barrel-rust-001",
+    "shopifyProductId": "your-shopify-product-id-6",
+    "name": "Barrel Trouser",
+    "slug": "barrel-trouser-rust",
+    "price": 1399,
+    "color": "Rust Clay",
+    "fit": "barrel",
+    "images": [
+      "https://images.unsplash.com/photo-1557862921-37829c790f19?w=800&q=80",
+      "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=800&q=80",
+      "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=800&q=80"
+    ],
+    "description": "Make a statement with our barrel trouser in rich rust clay. Bold yet wearable.",
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "availableSizes": ["XS", "S", "M"],
+    "modelInfo": {
+      "height": "185cm",
+      "size": "L"
+    },
+    "fitInfo": {
+      "description": "Wide through entire leg with subtle taper at ankle",
+      "features": [
+        "Mid-high rise for versatility",
+        "Barrel shape creates modern silhouette",
+        "Generous room throughout",
+        "Tapered leg opening: 18cm",
+        "Best for: statement looks, creative wear"
+      ]
+    },
+    "fabricInfo": {
+      "composition": "98% Cotton, 2% Elastane",
+      "weight": "320gsm",
+      "features": [
+        "Slight stretch for comfort",
+        "Enzyme washed for soft hand feel",
+        "Rich, saturated color",
+        "Maintains structure while draping beautifully"
+      ]
+    },
+    "careInstructions": [
+      "Machine wash cold inside out",
+      "Hang dry to maintain shape",
+      "Steam or iron on low heat",
+      "Wash separately first wear"
+    ],
+    "inStock": true,
+    "featured": false
+  }
+]

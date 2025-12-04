@@ -1,0 +1,275 @@
+.showcase {
+  min-height: 100vh;
+  background-color: var(--color-surface);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  min-height: 100vh;
+}
+
+@media (min-width: 1024px) {
+  .grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Image Section */
+.imageSection {
+  position: relative;
+  background-color: var(--color-stone);
+  overflow: hidden;
+}
+
+@media (min-width: 1024px) {
+  .imageSection {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+  }
+}
+
+.imageContainer {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 60vh;
+}
+
+@media (min-width: 1024px) {
+  .imageContainer {
+    min-height: 100vh;
+  }
+}
+
+.imageWrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  transition: opacity 0.6s ease;
+  pointer-events: none;
+}
+
+.imageWrapper.imageActive {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.05);
+  transition: transform 1s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.imageWrapper.imageActive .image {
+  transform: scale(1);
+}
+
+/* Image Dots */
+.imageDots {
+  position: absolute;
+  bottom: var(--space-4);
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: var(--space-2);
+  z-index: 10;
+}
+
+@media (min-width: 1024px) {
+  .imageDots {
+    display: none;
+  }
+}
+
+.dot {
+  width: 40px;
+  height: 4px;
+  background-color: rgba(255, 255, 255, 0.3);
+  border: none;
+  cursor: pointer;
+  transition: all var(--transition-base);
+}
+
+.dot:hover {
+  background-color: rgba(255, 255, 255, 0.5);
+}
+
+.dotActive {
+  background-color: white;
+}
+
+/* Content Section */
+.contentSection {
+  display: flex;
+  align-items: center;
+  padding: var(--space-8) var(--space-4);
+  background-color: var(--color-surface);
+}
+
+@media (min-width: 768px) {
+  .contentSection {
+    padding: var(--space-12) var(--space-6);
+  }
+}
+
+@media (min-width: 1024px) {
+  .contentSection {
+    padding: var(--space-12) var(--space-10);
+  }
+}
+
+.contentInner {
+  max-width: 600px;
+  width: 100%;
+}
+
+/* Fit Navigator */
+.fitNav {
+  display: none;
+  flex-direction: column;
+  gap: var(--space-1);
+  margin-bottom: var(--space-8);
+}
+
+@media (min-width: 1024px) {
+  .fitNav {
+    display: flex;
+  }
+}
+
+.fitButton {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) 0;
+  background: none;
+  border: none;
+  border-left: 3px solid transparent;
+  padding-left: var(--space-4);
+  text-align: left;
+  cursor: pointer;
+  transition: all var(--transition-base);
+  font-family: var(--font-primary);
+}
+
+.fitButton:hover {
+  border-left-color: var(--color-sand);
+}
+
+.fitButtonActive {
+  border-left-color: var(--color-charcoal);
+}
+
+.fitNumber {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-text-muted);
+  font-family: var(--font-japanese);
+}
+
+.fitButtonActive .fitNumber {
+  color: var(--color-charcoal);
+}
+
+.fitName {
+  font-size: var(--text-lg);
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  transition: color var(--transition-fast);
+}
+
+.fitButton:hover .fitName,
+.fitButtonActive .fitName {
+  color: var(--color-text-primary);
+}
+
+/* Content */
+.content {
+  animation: fadeInUp 0.6s ease;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.contentHeader {
+  margin-bottom: var(--space-4);
+}
+
+.subtitle {
+  margin-bottom: var(--space-2);
+  display: block;
+}
+
+.title {
+  font-size: clamp(var(--text-3xl), 5vw, var(--text-4xl));
+  margin-bottom: 0;
+}
+
+.description {
+  font-size: var(--text-lg);
+  line-height: 1.8;
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-6);
+}
+
+.actions {
+  display: flex;
+  gap: var(--space-3);
+  margin-bottom: var(--space-6);
+  flex-wrap: wrap;
+}
+
+/* Features */
+.features {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-4);
+  background-color: var(--color-stone);
+}
+
+.feature {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.featureIcon {
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-charcoal);
+  color: white;
+  font-size: var(--text-xs);
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.feature p {
+  margin: 0;
+  font-weight: 500;
+}
+
+/* Mobile adjustments */
+@media (max-width: 1023px) {
+  .contentInner {
+    max-width: 100%;
+  }
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "size": "XS",
+    "waist": "68-72",
+    "rise": "28",
+    "thigh": "28",
+    "knee": "22",
+    "legOpening": "15",
+    "outseam": "100"
+  },
+  {
+    "size": "S",
+    "waist": "73-77",
+    "rise": "29",
+    "thigh": "30",
+    "knee": "23",
+    "legOpening": "15.5",
+    "outseam": "102"
+  },
+  {
+    "size": "M",
+    "waist": "78-82",
+    "rise": "30",
+    "thigh": "32",
+    "knee": "24",
+    "legOpening": "16",
+    "outseam": "104"
+  },
+  {
+    "size": "L",
+    "waist": "83-87",
+    "rise": "31",
+    "thigh": "34",
+    "knee": "25",
+    "legOpening": "16.5",
+    "outseam": "106"
+  },
+  {
+    "size": "XL",
+    "waist": "88-94",
+    "rise": "32",
+    "thigh": "36",
+    "knee": "26",
+    "legOpening": "17",
+    "outseam": "108"
+  }
+]

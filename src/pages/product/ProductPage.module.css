@@ -1,0 +1,142 @@
+.page {
+  min-height: 100vh;
+  padding: var(--space-4) 0 var(--space-12) 0;
+}
+
+.breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-bottom: var(--space-4);
+  flex-wrap: wrap;
+}
+
+.breadcrumb {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+  transition: color var(--transition-fast);
+}
+
+.breadcrumb:hover {
+  color: var(--color-text-primary);
+}
+
+.breadcrumbSeparator {
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+}
+
+.breadcrumbCurrent {
+  font-size: var(--text-sm);
+  color: var(--color-text-primary);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+  margin-bottom: var(--space-12);
+}
+
+@media (min-width: 1024px) {
+  .grid {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-10);
+  }
+}
+
+.gallerySection {
+  position: sticky;
+  top: calc(var(--header-height) + var(--space-3));
+  height: fit-content;
+}
+
+@media (max-width: 1023px) {
+  .gallerySection {
+    position: relative;
+    top: 0;
+  }
+}
+
+.infoSection {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.fit {
+  margin-bottom: 0;
+}
+
+.title {
+  font-size: var(--text-4xl);
+  margin-bottom: var(--space-1);
+}
+
+.color {
+  font-size: var(--text-base);
+  color: var(--color-text-secondary);
+  margin: 0;
+}
+
+.price {
+  font-size: var(--text-2xl);
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin: var(--space-2) 0 0 0;
+}
+
+.description {
+  font-size: var(--text-base);
+  line-height: 1.7;
+  color: var(--color-text-secondary);
+}
+
+.sizeGuideLink {
+  display: inline-block;
+  margin-top: var(--space-2);
+}
+
+.actions {
+  margin-top: var(--space-4);
+}
+
+.modelInfo {
+  padding: var(--space-3);
+  background-color: var(--color-stone);
+  text-align: center;
+}
+
+.shippingInfo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.detailsGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+}
+
+@media (min-width: 768px) {
+  .detailsGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.notFound {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-4);
+  min-height: 60vh;
+  text-align: center;
+}

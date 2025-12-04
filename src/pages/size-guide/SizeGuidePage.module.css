@@ -1,0 +1,106 @@
+.page {
+  min-height: 100vh;
+  padding: var(--space-8) 0;
+}
+
+.header {
+  margin-bottom: var(--space-6);
+  max-width: 800px;
+}
+
+.subtitle {
+  font-size: var(--text-lg);
+  color: var(--color-text-secondary);
+  margin-top: var(--space-3);
+}
+
+.section {
+  margin-bottom: var(--space-8);
+}
+
+.measurementGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+  margin-top: var(--space-4);
+}
+
+@media (min-width: 768px) {
+  .measurementGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-6);
+  }
+}
+
+.measurementItem {
+  padding: var(--space-4);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+}
+
+.measurementItem h4 {
+  font-size: var(--text-lg);
+  margin-bottom: var(--space-2);
+}
+
+.measurementItem p {
+  color: var(--color-text-secondary);
+  margin: 0;
+}
+
+.fitNotes {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+  margin-top: var(--space-4);
+}
+
+@media (min-width: 768px) {
+  .fitNotes {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.fitNote {
+  padding: var(--space-4);
+  background-color: var(--color-stone);
+  border: none;
+}
+
+.fitNote h4 {
+  font-size: var(--text-lg);
+  margin-bottom: var(--space-2);
+}
+
+.fitNote p {
+  color: var(--color-text-secondary);
+  margin: 0;
+  line-height: 1.7;
+}
+
+.tipsList {
+  list-style: none;
+  padding: 0;
+  margin-top: var(--space-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.tipsList li {
+  padding-left: var(--space-4);
+  position: relative;
+}
+
+.tipsList li::before {
+  content: '—';
+  position: absolute;
+  left: 0;
+  color: var(--color-text-muted);
+}
+
+.tipsList p {
+  margin: 0;
+  color: var(--color-text-secondary);
+  line-height: 1.7;
+}
